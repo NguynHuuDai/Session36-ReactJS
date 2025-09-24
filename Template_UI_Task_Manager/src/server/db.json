@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Học Redux Toolkit",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "taskName": "Làm bài tập T5",
+      "priority": "medium",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "taskName": "Ôn lại TypeScript",
+      "priority": "low",
+      "completed": false
+    }
+  ]
+}

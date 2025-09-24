@@ -1,0 +1,6 @@
+export default interface Task {
+    id: number;
+    taskName: string;
+    completed: boolean;
+    priority: string;
+ }
